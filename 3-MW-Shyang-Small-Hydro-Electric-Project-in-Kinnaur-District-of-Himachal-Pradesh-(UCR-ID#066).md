@@ -1,6 +1,8 @@
 Welcome to the Project-066 wiki!
-
-
+UCR Member: CREDUCE TECHNOLOGIES PRIVATE LIMITED
+__________________________________________________
+3 MW Shyang Small Hydro Electric Project in Kinnaur District of Himachal Pradesh 
+The proposed project tile under UCR is “3 MW Shyang Small Hydro Electric Project in Kinnaur District of Himachal Pradesh”, which is a small hydro power project located in village Shongtong of Kinnaur district in the state of Himachal Pradesh (India). The project is an operational activity with continuous reduction of GHG, currently being applied for Registration under “Universal Carbon Registry” (UCR).
 _______________________________________
 India's Fastest, Low Cost and Simple Carbon & Water Credits Protocol
 
